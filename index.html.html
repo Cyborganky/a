@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ElevatX | Influencer Marketing Management</title>
+    
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <link rel="stylesheet" href="css/style.css">
+    
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@100..900&display=swap');
+        body {
+            font-family: 'Inter', sans-serif;
+            scroll-behavior: smooth;
+        }
+    </style>
+</head>
+<body class="bg-gray-950 text-gray-100 antialiased">
+
+    <header class="sticky top-0 z-50 bg-gray-950/90 backdrop-blur-sm shadow-xl border-b border-indigo-900/50">
+        <nav class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-4 flex justify-between items-center">
+            <a href="#home" class="text-3xl font-extrabold text-indigo-400 tracking-tighter hover:text-indigo-300 transition duration-300">
+                ElevatX<span class="text-gray-100 text-base font-normal">.in</span>
+            </a>
+            
+            <div class="hidden md:flex space-x-8 text-lg font-medium">
+                <a href="#portfolio" class="text-gray-300 hover:text-indigo-400 transition duration-150">Portfolio</a>
+                <a href="#clients" class="text-gray-300 hover:text-indigo-400 transition duration-150">Clients</a>
+                <a href="#career" class="text-gray-300 hover:text-indigo-400 transition duration-150">Careers</a>
+                <a href="#contact" class="text-gray-300 hover:text-indigo-400 transition duration-150">Contact</a>
+            </div>
+
+            <button id="mobile-menu-button" class="md:hidden text-indigo-400 focus:outline-none">
+                <svg class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16m-7 6h7"></path>
+                </svg>
+            </button>
+        </nav>
+
+        <div id="mobile-menu" class="hidden md:hidden bg-gray-900 border-t border-indigo-900/50">
+            <div class="px-4 pt-2 pb-3 space-y-2 sm:px-6 flex flex-col">
+                <a href="#portfolio" class="text-gray-300 hover:text-indigo-400 transition duration-150 block py-2 rounded-md text-base font-medium" onclick="closeMobileMenu()">Portfolio</a>
+                <a href="#clients" class="text-gray-300 hover:text-indigo-400 transition duration-150 block py-2 rounded-md text-base font-medium" onclick="closeMobileMenu()">Clients</a>
+                <a href="#career" class="text-gray-300 hover:text-indigo-400 transition duration-150 block py-2 rounded-md text-base font-medium" onclick="closeMobileMenu()">Careers</a>
+                <a href="#contact" class="text-gray-300 hover:text-indigo-400 transition duration-150 block py-2 rounded-md text-base font-medium" onclick="closeMobileMenu()">Contact</a>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        
+        <section id="home" class="min-h-screen flex items-center justify-center text-center px-6 py-20 relative overflow-hidden">
+            <div class="absolute inset-0 z-0 opacity-20" style="background: radial-gradient(circle at 50% 10%, #1f2937 0%, transparent 70%);"></div>
+            
+            <div class="max-w-4xl z-10">
+                <h1 class="text-5xl sm:text-7xl font-extrabold leading-tight mb-4 tracking-tighter">
+                    <span class="text-indigo-400 text-neon-glow block">ElevatX:</span>
+                    <span class="block">Scale Your Influence.</span>
+                </h1>
+                <p class="text-xl sm:text-2xl text-gray-400 mb-10 max-w-2xl mx-auto">
+                    We manage the world's most dynamic creators, connecting authentic influence with future-forward brands.
+                </p>
+                <a href="#contact" class="inline-block px-10 py-4 text-lg font-bold rounded-full bg-indigo-600 hover:bg-indigo-500 text-white btn-glow">
+                    Partner With Us
+                </a>
+            </div>
+        </section>
+
+        <section id="portfolio" class="py-24 bg-gray-900 border-t border-b border-indigo-900/50">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <h2 class="text-4xl font-bold text-center mb-16 text-indigo-400 text-neon-glow">Featured Campaigns & Successes</h2>
+
+                <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-10">
+                    
+                    <div class="bg-gray-800 rounded-xl overflow-hidden shadow-2xl transition duration-500 hover:scale-[1.02] hover:shadow-indigo-500/30">
+                        <img src="assets/tech_launch.jpg" alt="Tech Product Launch Campaign" class="w-full h-48 object-cover">
+                        <div class="p-6">
+                            <h3 class="text-2xl font-semibold mb-2 text-indigo-300">The Horizon AI Launch</h3>
+                            <span class="inline-block bg-indigo-600 text-xs font-semibold px-3 py-1 rounded-full mb-4">Tech/Nano-Influencers</span>
+                            <p class="text-gray-400 text-sm">Orchestrated a tiered rollout across 50 micro-creators, resulting in 4M impressions and a 15% lift in pre-order conversions.</p>
+                        </div>
+                    </div>
+
+                    <div class="bg-gray-800 rounded-xl overflow-hidden shadow-2xl transition duration-500 hover:scale-[1.02] hover:shadow-indigo-500/30">
+                        <img src="assets/fashion_collab.jpg" alt="Sustainable Fashion Collaboration" class="w-full h-48 object-cover">
+                        <div class="p-6">
+                            <h3 class="text-2xl font-semibold mb-2 text-indigo-300">Sustainable Style Swap</h3>
+                            <span class="inline-block bg-pink-600 text-xs font-semibold px-3 py-1 rounded-full mb-4">Fashion/Lifestyle</span>
+                            <p class="text-gray-400 text-sm">Managed a macro-influencer collaboration that sold out the limited-edition collection within 72 hours of launch.</p>
+                        </div>
+                    </div>
+
+                    <div class="bg-gray-800 rounded-xl overflow-hidden shadow-2xl transition duration-500 hover:scale-[1.02] hover:shadow-indigo-500/30">
+                        <img src="assets/gaming_event.jpg" alt="Esports & Gaming Event Promotion" class="w-full h-48 object-cover">
+                        <div class="p-6">
+                            <h3 class="text-2xl font-semibold mb-2 text-indigo-300">Global Gaming Circuit</h3>
+                            <span class="inline-block bg-purple-600 text-xs font-semibold px-3 py-1 rounded-full mb-4">Esports/Twitch</span>
+                            <p class="text-gray-400 text-sm">Secured exclusive streaming partnerships to drive 500k concurrent viewers to the final tournament broadcast.</p>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+        
+        <section id="clients" class="py-24">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <h2 class="text-4xl font-bold text-center mb-16 text-indigo-400 text-neon-glow">Trusted by Industry Leaders</h2>
+
+                <div class="text-center mb-12">
+                    <p class="text-2xl italic text-gray-300">
+                        "ElevatX is the only firm that truly understands conversion-driven influence. Our ROI has never been higher."
+                    </p>
+                    <p class="mt-4 text-lg font-semibold text-indigo-400">— Sarah L., CMO of <span class="text-gray-100">FutureSoft</span></p>
+                </div>
+                
+                <div class="flex flex-wrap justify-center items-center gap-10 opacity-70 mt-12">
+                    <img src="assets/brand_a_logo.png" alt="Client Logo Brand A" class="h-10 sm:h-12 grayscale hover:grayscale-0 transition duration-300">
+                    <img src="assets/global_co_logo.png" alt="Client Logo Global Co" class="h-10 sm:h-12 grayscale hover:grayscale-0 transition duration-300">
+                    <img src="assets/media_inc_logo.png" alt="Client Logo Media Inc" class="h-10 sm:h-12 grayscale hover:grayscale-0 transition duration-300">
+                    <img src="assets/fintech_logo.png" alt="Client Logo FinTech" class="h-10 sm:h-12 grayscale hover:grayscale-0 transition duration-300">
+                    <img src="assets/startup_y_logo.png" alt="Client Logo Startup Y" class="h-10 sm:h-12 grayscale hover:grayscale-0 transition duration-300">
+                </div>
+            </div>
+        </section>
+
+        <section id="career" class="py-24 bg-gray-900 border-t border-b border-indigo-900/50">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <h2 class="text-4xl font-bold text-center mb-16 text-indigo-400 text-neon-glow">Join the ElevatX Team</h2>
+                <p class="text-center text-lg text-gray-400 mb-12 max-w-3xl mx-auto">
+                    We're building the future of creator partnerships. If you're a strategic thinker with a passion for digital culture, we want to hear from you.
+                </p>
+
+                <div class="space-y-6">
+                    <div class="bg-gray-800 p-6 rounded-xl border border-gray-700 hover:border-indigo-500 transition duration-300 flex justify-between items-center flex-wrap">
+                        <div>
+                            <h3 class="text-2xl font-semibold text-indigo-300">Senior Creator Manager</h3>
+                            <p class="text-gray-400">Full-Time | Remote (US/EU)</p>
+                        </div>
+                        <a href="#contact" class="mt-4 sm:mt-0 text-indigo-400 hover:text-indigo-300 font-semibold border border-indigo-500 px-4 py-2 rounded-lg transition duration-300">Apply Now &rarr;</a>
+                    </div>
+                    
+                    <div class="bg-gray-800 p-6 rounded-xl border border-gray-700 hover:border-indigo-500 transition duration-300 flex justify-between items-center flex-wrap">
+                        <div>
+                            <h3 class="text-2xl font-semibold text-indigo-300">Digital Campaign Strategist</h3>
+                            <p class="text-gray-400">Full-Time | New York / Hybrid</p>
+                        </div>
+                        <a href="#contact" class="mt-4 sm:mt-0 text-indigo-400 hover:text-indigo-300 font-semibold border border-indigo-500 px-4 py-2 rounded-lg transition duration-300">Apply Now &rarr;</a>
+                    </div>
+                    
+                    <div class="bg-gray-800 p-6 rounded-xl border border-gray-700 hover:border-indigo-500 transition duration-300 flex justify-between items-center flex-wrap">
+                        <div>
+                            <h3 class="text-2xl font-semibold text-indigo-300">Data Analyst - Influence Metrics</h3>
+                            <p class="text-gray-400">Contract | Remote</p>
+                        </div>
+                        <a href="#contact" class="mt-4 sm:mt-0 text-indigo-400 hover:text-indigo-300 font-semibold border border-indigo-500 px-4 py-2 rounded-lg transition duration-300">Apply Now &rarr;</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="contact" class="py-24">
+            <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+                <h2 class="text-4xl font-bold text-center mb-16 text-indigo-400 text-neon-glow">Get In Touch</h2>
+                
+                <div class="bg-gray-800 p-8 sm:p-12 rounded-2xl shadow-2xl border border-indigo-800/50">
+                    <form action="#" method="POST" class="space-y-6">
+                        
+                        <div>
+                            <label for="name" class="block text-sm font-medium text-gray-300 mb-2">Full Name</label>
+                            <input type="text" id="name" name="name" required class="w-full px-4 py-3 bg-gray-900 border border-gray-700 rounded-lg text-gray-100 placeholder-gray-500 focus:ring-indigo-500 focus:border-indigo-500 transition duration-150">
+                        </div>
+                        
+                        <div>
+                            <label for="email" class="block text-sm font-medium text-gray-300 mb-2">Work Email</label>
+                            <input type="email" id="email" name="email" required class="w-full px-4 py-3 bg-gray-900 border border-gray-700 rounded-lg text-gray-100 placeholder-gray-500 focus:ring-indigo-500 focus:border-indigo-500 transition duration-150">
+                        </div>
+                        
+                        <div>
+                            <label for="topic" class="block text-sm font-medium text-gray-300 mb-2">Topic of Interest</label>
+                            <select id="topic" name="topic" required class="w-full px-4 py-3 bg-gray-900 border border-gray-700 rounded-lg text-gray-100 focus:ring-indigo-500 focus:border-indigo-500 transition duration-150 appearance-none">
+                                <option value="" disabled selected class="text-gray-500">Select one...</option>
+                                <option value="brand_partnership" class="bg-gray-900 text-gray-100">Brand Partnership</option>
+                                <option value="creator_management" class="bg-gray-900 text-gray-100">Creator Management</option>
+                                <option value="career_inquiry" class="bg-gray-900 text-gray-100">Career Inquiry</option>
+                                <option value="other" class="bg-gray-900 text-gray-100">Other</option>
+                            </select>
+                        </div>
+
+                        <div>
+                            <label for="message" class="block text-sm font-medium text-gray-300 mb-2">Your Message</label>
+                            <textarea id="message" name="message" rows="5" required class="w-full px-4 py-3 bg-gray-900 border border-gray-700 rounded-lg text-gray-100 placeholder-gray-500 focus:ring-indigo-500 focus:border-indigo-500 transition duration-150"></textarea>
+                        </div>
+                        
+                        <button type="submit" class="w-full px-6 py-4 text-lg font-bold rounded-lg bg-indigo-600 hover:bg-indigo-500 text-white btn-glow">
+                            Send Inquiry
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="bg-gray-950 border-t border-indigo-900/50 py-10">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <p class="text-xl font-bold text-indigo-400 mb-4">ElevatX</p>
+            <p class="text-gray-500 text-sm">&copy; 2024 ElevatX, LLC. All rights reserved. | Influence Management Redefined.</p>
+            <div class="flex justify-center space-x-6 mt-4">
+                <a href="#" class="text-gray-400 hover:text-indigo-400 transition duration-300">Privacy Policy</a>
+                <a href="#" class="text-gray-400 hover:text-indigo-400 transition duration-300">Terms of Service</a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+
+</body>
+</html>
